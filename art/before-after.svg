@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="324" viewBox="0 0 1000 324">
+<rect width="1000" height="324" rx="20" fill="#f3f6f9"/>
+<g font-family="Arial, sans-serif" fill="#132639">
+<text x="37" y="43" font-size="25" font-weight="700">A file can pass preflight with a visible gap</text>
+<text x="37" y="70" font-size="15" fill="#4f6175">SYNTHETIC PLATFORM + WALKWAY  /  SAME SCALE AND VIEW</text>
+<rect x="36" y="92" width="453" height="181" rx="12" fill="#fff"/>
+<rect x="511" y="92" width="453" height="181" rx="12" fill="#fff"/>
+<text x="58" y="123" font-size="18" font-weight="700">01  BEFORE</text>
+<text x="533" y="123" font-size="18" font-weight="700">02  AFTER</text>
+<g stroke="#537092" stroke-width="1.2" fill="#bfd0e8">
+<rect x="62" y="160" width="230.4" height="64"/>
+<rect x="537" y="160" width="230.4" height="64"/>
+</g>
+<g stroke="#326e5c" stroke-width="1.2" fill="#afdcc9">
+<rect x="302" y="160" width="144" height="64"/>
+<rect x="767.4" y="160" width="153.6" height="64"/>
+</g>
+<rect x="292.4" y="160" width="9.6" height="64" fill="#e99b77" opacity=".7"/>
+<path d="M297.2 213v25h16" fill="none" stroke="#a34829" stroke-width="1.5"/>
+<text x="319" y="243" font-size="14" font-weight="700" fill="#963d20">152.4 mm gap</text>
+<path d="M767.4 210v28h16" fill="none" stroke="#326e5c" stroke-width="1.5"/>
+<text x="790" y="243" font-size="14" font-weight="700" fill="#25634f">Flush in plan</text>
+<text x="74" y="198" font-size="15">Platform</text><text x="316" y="198" font-size="15">Walkway</text>
+<text x="549" y="198" font-size="15">Platform</text><text x="783" y="198" font-size="15">Walkway</text>
+<text x="37" y="301" font-size="15" fill="#4f6175">Both files export a GLB. The joint is still a manual review item.</text>
+</g>
+</svg>
